@@ -1,0 +1,114 @@
+:root {
+    --app-surface: #f4f7fb;
+    --app-surface-strong: #ffffff;
+    --app-border: rgba(15, 23, 42, 0.08);
+    --app-ink: #0f172a;
+    --app-muted: #64748b;
+    --app-primary: #0f4c81;
+    --app-primary-alt: #d97706;
+}
+
+html,
+body {
+    min-height: 100%;
+}
+
+body {
+    background:
+        radial-gradient(circle at top left, rgba(15, 76, 129, 0.15), transparent 26%),
+        radial-gradient(circle at top right, rgba(217, 119, 6, 0.12), transparent 24%),
+        linear-gradient(180deg, #f8fbff 0%, #eef3f9 100%);
+    color: var(--app-ink);
+    font-family: 'Manrope', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.app-navbar {
+    backdrop-filter: blur(16px);
+    background: rgba(255, 255, 255, 0.82);
+    border-bottom: 1px solid var(--app-border);
+}
+
+.app-shell {
+    min-height: calc(100vh - 4rem);
+}
+
+.app-card,
+.auth-card {
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid var(--app-border);
+    box-shadow: 0 24px 80px rgba(15, 23, 42, 0.08);
+}
+
+.app-card {
+    border-radius: 1.25rem;
+}
+
+.auth-card {
+    border-radius: 1.5rem;
+}
+
+.metric-card {
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    border-radius: 1.1rem;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(248, 250, 252, 0.96));
+    box-shadow: 0 16px 48px rgba(15, 23, 42, 0.06);
+}
+
+.metric-icon {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+}
+
+.metric-icon.primary {
+    background: linear-gradient(135deg, #0f4c81, #1d6fd8);
+}
+
+.metric-icon.warning {
+    background: linear-gradient(135deg, #d97706, #f59e0b);
+}
+
+.metric-icon.success {
+    background: linear-gradient(135deg, #15803d, #22c55e);
+}
+
+.metric-icon.neutral {
+    background: linear-gradient(135deg, #334155, #64748b);
+}
+
+.hero-banner {
+    background: linear-gradient(135deg, #0f4c81 0%, #0f172a 56%, #d97706 140%);
+    color: #fff;
+}
+
+.hero-banner .text-muted,
+.hero-banner .small,
+.hero-banner p {
+    color: rgba(255, 255, 255, 0.82) !important;
+}
+
+.table thead th {
+    border-top: 0;
+    color: var(--app-muted);
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.badge-soft {
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    background: rgba(15, 76, 129, 0.08);
+    color: var(--app-primary);
+}
+
+.section-title {
+    letter-spacing: -0.03em;
+}
+
+.text-app-muted {
+    color: var(--app-muted);
+}
